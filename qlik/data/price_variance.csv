@@ -1,0 +1,546 @@
+PriceKey,PV_Category,PV_Item,PV_BusinessUnit,AvgPrice,BestPrice,PriceIndex,PriceSavings
+Facilities|hvac maintenance|APAC Ops,Facilities,hvac maintenance,APAC Ops,1651.89,1423.12,1.161,139318.15
+Facilities|hvac maintenance|Corporate,Facilities,hvac maintenance,Corporate,1428.82,1423.12,1.004,3513.76
+Facilities|hvac maintenance|EMEA Ops,Facilities,hvac maintenance,EMEA Ops,1625.73,1423.12,1.142,128654.41
+Facilities|hvac maintenance|Manufacturing,Facilities,hvac maintenance,Manufacturing,1676.21,1423.12,1.178,140209.51
+Facilities|hvac maintenance|North America Ops,Facilities,hvac maintenance,North America Ops,1458.0,1423.12,1.025,21341.38
+Facilities|hvac maintenance|R&D,Facilities,hvac maintenance,R&D,1423.12,1423.12,1.0,0.0
+Facilities|invoice see attached|APAC Ops,Facilities,invoice see attached,APAC Ops,1633.4,1345.31,1.214,27656.38
+Facilities|invoice see attached|Corporate,Facilities,invoice see attached,Corporate,1455.72,1345.31,1.082,9384.29
+Facilities|invoice see attached|EMEA Ops,Facilities,invoice see attached,EMEA Ops,1689.75,1345.31,1.256,27210.69
+Facilities|invoice see attached|Manufacturing,Facilities,invoice see attached,Manufacturing,1663.67,1345.31,1.237,29925.62
+Facilities|invoice see attached|North America Ops,Facilities,invoice see attached,North America Ops,1448.09,1345.31,1.076,12024.29
+Facilities|invoice see attached|R&D,Facilities,invoice see attached,R&D,1345.31,1345.31,1.0,0.0
+Facilities|janitorial services|APAC Ops,Facilities,janitorial services,APAC Ops,1614.45,1416.49,1.14,130458.33
+Facilities|janitorial services|Corporate,Facilities,janitorial services,Corporate,1416.49,1416.49,1.0,0.0
+Facilities|janitorial services|EMEA Ops,Facilities,janitorial services,EMEA Ops,1619.28,1416.49,1.143,121268.65
+Facilities|janitorial services|Manufacturing,Facilities,janitorial services,Manufacturing,1654.16,1416.49,1.168,138087.19
+Facilities|janitorial services|North America Ops,Facilities,janitorial services,North America Ops,1437.96,1416.49,1.015,15655.11
+Facilities|janitorial services|R&D,Facilities,janitorial services,R&D,1428.92,1416.49,1.009,7997.04
+Facilities|misc charges|APAC Ops,Facilities,misc charges,APAC Ops,1532.93,1311.71,1.169,15485.33
+Facilities|misc charges|Corporate,Facilities,misc charges,Corporate,1311.71,1311.71,1.0,0.0
+Facilities|misc charges|EMEA Ops,Facilities,misc charges,EMEA Ops,1675.97,1311.71,1.278,51360.29
+Facilities|misc charges|Manufacturing,Facilities,misc charges,Manufacturing,1663.59,1311.71,1.268,24631.4
+Facilities|misc charges|North America Ops,Facilities,misc charges,North America Ops,1398.86,1311.71,1.066,7146.51
+Facilities|misc charges|R&D,Facilities,misc charges,R&D,1391.27,1311.71,1.061,6921.62
+Facilities|monthly charges|APAC Ops,Facilities,monthly charges,APAC Ops,1545.01,1343.09,1.15,22008.92
+Facilities|monthly charges|Corporate,Facilities,monthly charges,Corporate,1403.61,1343.09,1.045,5930.95
+Facilities|monthly charges|EMEA Ops,Facilities,monthly charges,EMEA Ops,1639.28,1343.09,1.221,22510.6
+Facilities|monthly charges|Manufacturing,Facilities,monthly charges,Manufacturing,1678.2,1343.09,1.25,27479.14
+Facilities|monthly charges|North America Ops,Facilities,monthly charges,North America Ops,1451.45,1343.09,1.081,10186.16
+Facilities|monthly charges|R&D,Facilities,monthly charges,R&D,1343.09,1343.09,1.0,0.0
+Facilities|net 30 invoice|APAC Ops,Facilities,net 30 invoice,APAC Ops,1611.82,1380.57,1.167,15955.65
+Facilities|net 30 invoice|Corporate,Facilities,net 30 invoice,Corporate,1402.78,1380.57,1.016,2265.06
+Facilities|net 30 invoice|EMEA Ops,Facilities,net 30 invoice,EMEA Ops,1624.87,1380.57,1.177,23207.84
+Facilities|net 30 invoice|Manufacturing,Facilities,net 30 invoice,Manufacturing,1602.38,1380.57,1.161,18409.72
+Facilities|net 30 invoice|North America Ops,Facilities,net 30 invoice,North America Ops,1380.57,1380.57,1.0,0.0
+Facilities|net 30 invoice|R&D,Facilities,net 30 invoice,R&D,1434.21,1380.57,1.039,5953.14
+Facilities|security guard services|APAC Ops,Facilities,security guard services,APAC Ops,1625.58,1417.29,1.147,137676.1
+Facilities|security guard services|Corporate,Facilities,security guard services,Corporate,1419.03,1417.29,1.001,1018.93
+Facilities|security guard services|EMEA Ops,Facilities,security guard services,EMEA Ops,1660.65,1417.29,1.172,150151.74
+Facilities|security guard services|Manufacturing,Facilities,security guard services,Manufacturing,1641.49,1417.29,1.158,123532.53
+Facilities|security guard services|North America Ops,Facilities,security guard services,North America Ops,1430.37,1417.29,1.009,7926.17
+Facilities|security guard services|R&D,Facilities,security guard services,R&D,1417.29,1417.29,1.0,0.0
+Facilities|services per contract|APAC Ops,Facilities,services per contract,APAC Ops,1532.22,1359.73,1.127,16213.91
+Facilities|services per contract|Corporate,Facilities,services per contract,Corporate,1437.39,1359.73,1.057,9707.95
+Facilities|services per contract|EMEA Ops,Facilities,services per contract,EMEA Ops,1621.05,1359.73,1.192,32926.1
+Facilities|services per contract|Manufacturing,Facilities,services per contract,Manufacturing,1605.61,1359.73,1.181,20654.5
+Facilities|services per contract|North America Ops,Facilities,services per contract,North America Ops,1359.73,1359.73,1.0,0.0
+Facilities|services per contract|R&D,Facilities,services per contract,R&D,1367.41,1359.73,1.006,729.97
+Facilities|waste removal|APAC Ops,Facilities,waste removal,APAC Ops,1626.62,1407.74,1.155,141615.67
+Facilities|waste removal|Corporate,Facilities,waste removal,Corporate,1411.55,1407.74,1.003,2391.46
+Facilities|waste removal|EMEA Ops,Facilities,waste removal,EMEA Ops,1601.97,1407.74,1.138,94006.75
+Facilities|waste removal|Manufacturing,Facilities,waste removal,Manufacturing,1646.32,1407.74,1.169,139331.2
+Facilities|waste removal|North America Ops,Facilities,waste removal,North America Ops,1431.55,1407.74,1.017,14807.36
+Facilities|waste removal|R&D,Facilities,waste removal,R&D,1407.74,1407.74,1.0,0.0
+IT Hardware|docking station|APAC Ops,IT Hardware,docking station,APAC Ops,973.83,840.54,1.159,66244.77
+IT Hardware|docking station|Corporate,IT Hardware,docking station,Corporate,840.54,840.54,1.0,0.0
+IT Hardware|docking station|EMEA Ops,IT Hardware,docking station,EMEA Ops,970.03,840.54,1.154,53607.4
+IT Hardware|docking station|Manufacturing,IT Hardware,docking station,Manufacturing,991.41,840.54,1.179,88708.03
+IT Hardware|docking station|North America Ops,IT Hardware,docking station,North America Ops,848.95,840.54,1.01,3455.4
+IT Hardware|docking station|R&D,IT Hardware,docking station,R&D,871.23,840.54,1.037,12887.09
+IT Hardware|invoice see attached|APAC Ops,IT Hardware,invoice see attached,APAC Ops,961.17,834.53,1.152,9624.94
+IT Hardware|invoice see attached|Corporate,IT Hardware,invoice see attached,Corporate,846.61,834.53,1.014,1087.22
+IT Hardware|invoice see attached|EMEA Ops,IT Hardware,invoice see attached,EMEA Ops,1073.62,834.53,1.286,19366.13
+IT Hardware|invoice see attached|Manufacturing,IT Hardware,invoice see attached,Manufacturing,975.48,834.53,1.169,6483.84
+IT Hardware|invoice see attached|North America Ops,IT Hardware,invoice see attached,North America Ops,944.86,834.53,1.132,13240.31
+IT Hardware|invoice see attached|R&D,IT Hardware,invoice see attached,R&D,834.53,834.53,1.0,0.0
+IT Hardware|keyboard and mouse set|APAC Ops,IT Hardware,keyboard and mouse set,APAC Ops,988.97,861.26,1.148,65640.99
+IT Hardware|keyboard and mouse set|Corporate,IT Hardware,keyboard and mouse set,Corporate,869.12,861.26,1.009,3346.7
+IT Hardware|keyboard and mouse set|EMEA Ops,IT Hardware,keyboard and mouse set,EMEA Ops,993.26,861.26,1.153,54252.16
+IT Hardware|keyboard and mouse set|Manufacturing,IT Hardware,keyboard and mouse set,Manufacturing,975.94,861.26,1.133,61124.33
+IT Hardware|keyboard and mouse set|North America Ops,IT Hardware,keyboard and mouse set,North America Ops,861.26,861.26,1.0,0.0
+IT Hardware|keyboard and mouse set|R&D,IT Hardware,keyboard and mouse set,R&D,881.83,861.26,1.024,8145.39
+IT Hardware|laptop|APAC Ops,IT Hardware,laptop,APAC Ops,966.01,846.02,1.142,49676.51
+IT Hardware|laptop|Corporate,IT Hardware,laptop,Corporate,846.02,846.02,1.0,0.0
+IT Hardware|laptop|EMEA Ops,IT Hardware,laptop,EMEA Ops,980.5,846.02,1.159,67376.55
+IT Hardware|laptop|Manufacturing,IT Hardware,laptop,Manufacturing,984.52,846.02,1.164,68140.41
+IT Hardware|laptop|North America Ops,IT Hardware,laptop,North America Ops,874.1,846.02,1.033,12522.59
+IT Hardware|laptop|R&D,IT Hardware,laptop,R&D,858.28,846.02,1.014,5823.71
+IT Hardware|misc charges|APAC Ops,IT Hardware,misc charges,APAC Ops,985.5,824.28,1.196,16766.43
+IT Hardware|misc charges|Corporate,IT Hardware,misc charges,Corporate,1038.72,824.28,1.26,13295.22
+IT Hardware|misc charges|EMEA Ops,IT Hardware,misc charges,EMEA Ops,962.22,824.28,1.167,9517.75
+IT Hardware|misc charges|Manufacturing,IT Hardware,misc charges,Manufacturing,978.45,824.28,1.187,11254.35
+IT Hardware|misc charges|North America Ops,IT Hardware,misc charges,North America Ops,1145.35,824.28,1.39,20227.01
+IT Hardware|misc charges|R&D,IT Hardware,misc charges,R&D,824.28,824.28,1.0,0.0
+IT Hardware|monitor 27in|APAC Ops,IT Hardware,monitor 27in,APAC Ops,986.7,841.35,1.173,62648.92
+IT Hardware|monitor 27in|Corporate,IT Hardware,monitor 27in,Corporate,841.35,841.35,1.0,0.0
+IT Hardware|monitor 27in|EMEA Ops,IT Hardware,monitor 27in,EMEA Ops,990.51,841.35,1.177,66826.16
+IT Hardware|monitor 27in|Manufacturing,IT Hardware,monitor 27in,Manufacturing,985.78,841.35,1.172,61962.37
+IT Hardware|monitor 27in|North America Ops,IT Hardware,monitor 27in,North America Ops,869.92,841.35,1.034,13770.28
+IT Hardware|monitor 27in|R&D,IT Hardware,monitor 27in,R&D,860.25,841.35,1.022,6804.01
+IT Hardware|monthly charges|APAC Ops,IT Hardware,monthly charges,APAC Ops,909.18,873.48,1.041,2891.47
+IT Hardware|monthly charges|Corporate,IT Hardware,monthly charges,Corporate,964.3,873.48,1.104,7537.36
+IT Hardware|monthly charges|EMEA Ops,IT Hardware,monthly charges,EMEA Ops,944.31,873.48,1.081,5028.72
+IT Hardware|monthly charges|Manufacturing,IT Hardware,monthly charges,Manufacturing,956.82,873.48,1.095,6583.31
+IT Hardware|monthly charges|North America Ops,IT Hardware,monthly charges,North America Ops,917.77,873.48,1.051,1948.49
+IT Hardware|monthly charges|R&D,IT Hardware,monthly charges,R&D,873.48,873.48,1.0,0.0
+IT Hardware|net 30 invoice|APAC Ops,IT Hardware,net 30 invoice,APAC Ops,1023.96,833.51,1.229,16950.91
+IT Hardware|net 30 invoice|Corporate,IT Hardware,net 30 invoice,Corporate,840.89,833.51,1.009,1166.08
+IT Hardware|net 30 invoice|EMEA Ops,IT Hardware,net 30 invoice,EMEA Ops,1081.54,833.51,1.298,16618.3
+IT Hardware|net 30 invoice|Manufacturing,IT Hardware,net 30 invoice,Manufacturing,1340.29,833.51,1.608,26859.57
+IT Hardware|net 30 invoice|North America Ops,IT Hardware,net 30 invoice,North America Ops,833.51,833.51,1.0,0.0
+IT Hardware|net 30 invoice|R&D,IT Hardware,net 30 invoice,R&D,846.86,833.51,1.016,1229.06
+IT Hardware|server rack unit|APAC Ops,IT Hardware,server rack unit,APAC Ops,977.78,849.94,1.15,54713.77
+IT Hardware|server rack unit|Corporate,IT Hardware,server rack unit,Corporate,850.49,849.94,1.001,309.86
+IT Hardware|server rack unit|EMEA Ops,IT Hardware,server rack unit,EMEA Ops,969.5,849.94,1.141,54758.43
+IT Hardware|server rack unit|Manufacturing,IT Hardware,server rack unit,Manufacturing,1006.46,849.94,1.184,61666.82
+IT Hardware|server rack unit|North America Ops,IT Hardware,server rack unit,North America Ops,849.94,849.94,1.0,0.0
+IT Hardware|server rack unit|R&D,IT Hardware,server rack unit,R&D,853.73,849.94,1.004,1609.61
+IT Hardware|services per contract|APAC Ops,IT Hardware,services per contract,APAC Ops,1135.81,858.52,1.323,24401.37
+IT Hardware|services per contract|Corporate,IT Hardware,services per contract,Corporate,858.52,858.52,1.0,0.0
+IT Hardware|services per contract|EMEA Ops,IT Hardware,services per contract,EMEA Ops,1062.69,858.52,1.238,11025.05
+IT Hardware|services per contract|Manufacturing,IT Hardware,services per contract,Manufacturing,1123.79,858.52,1.309,20160.61
+IT Hardware|services per contract|North America Ops,IT Hardware,services per contract,North America Ops,952.82,858.52,1.11,6034.78
+IT Hardware|services per contract|R&D,IT Hardware,services per contract,R&D,868.06,858.52,1.011,1125.05
+Logistics|expedited air freight|APAC Ops,Logistics,expedited air freight,APAC Ops,1166.4,1041.28,1.12,21895.33
+Logistics|expedited air freight|Corporate,Logistics,expedited air freight,Corporate,1058.48,1041.28,1.017,2958.46
+Logistics|expedited air freight|EMEA Ops,Logistics,expedited air freight,EMEA Ops,1183.1,1041.28,1.136,23400.09
+Logistics|expedited air freight|Manufacturing,Logistics,expedited air freight,Manufacturing,1223.55,1041.28,1.175,32807.86
+Logistics|expedited air freight|North America Ops,Logistics,expedited air freight,North America Ops,1041.28,1041.28,1.0,0.0
+Logistics|expedited air freight|R&D,Logistics,expedited air freight,R&D,1066.01,1041.28,1.024,2769.78
+Logistics|freight ltl shipment|APAC Ops,Logistics,freight ltl shipment,APAC Ops,1197.97,1048.69,1.142,22391.75
+Logistics|freight ltl shipment|Corporate,Logistics,freight ltl shipment,Corporate,1058.15,1048.69,1.009,1644.61
+Logistics|freight ltl shipment|EMEA Ops,Logistics,freight ltl shipment,EMEA Ops,1195.15,1048.69,1.14,29291.92
+Logistics|freight ltl shipment|Manufacturing,Logistics,freight ltl shipment,Manufacturing,1195.11,1048.69,1.14,27672.04
+Logistics|freight ltl shipment|North America Ops,Logistics,freight ltl shipment,North America Ops,1078.99,1048.69,1.029,4937.49
+Logistics|freight ltl shipment|R&D,Logistics,freight ltl shipment,R&D,1048.69,1048.69,1.0,0.0
+Logistics|invoice see attached|APAC Ops,Logistics,invoice see attached,APAC Ops,1172.21,984.19,1.191,4888.66
+Logistics|invoice see attached|Corporate,Logistics,invoice see attached,Corporate,1064.77,984.19,1.082,1289.26
+Logistics|invoice see attached|EMEA Ops,Logistics,invoice see attached,EMEA Ops,1140.64,984.19,1.159,3598.48
+Logistics|invoice see attached|Manufacturing,Logistics,invoice see attached,Manufacturing,1192.5,984.19,1.212,7499.19
+Logistics|invoice see attached|North America Ops,Logistics,invoice see attached,North America Ops,984.19,984.19,1.0,0.0
+Logistics|invoice see attached|R&D,Logistics,invoice see attached,R&D,1067.14,984.19,1.084,1907.87
+Logistics|misc charges|APAC Ops,Logistics,misc charges,APAC Ops,1733.3,1019.53,1.7,11420.2
+Logistics|misc charges|Corporate,Logistics,misc charges,Corporate,1019.53,1019.53,1.0,0.0
+Logistics|misc charges|EMEA Ops,Logistics,misc charges,EMEA Ops,1390.47,1019.53,1.364,11499.07
+Logistics|misc charges|Manufacturing,Logistics,misc charges,Manufacturing,1211.38,1019.53,1.188,5755.46
+Logistics|misc charges|North America Ops,Logistics,misc charges,North America Ops,1026.32,1019.53,1.007,176.48
+Logistics|misc charges|R&D,Logistics,misc charges,R&D,1093.91,1019.53,1.073,1785.0
+Logistics|monthly charges|APAC Ops,Logistics,monthly charges,APAC Ops,1405.25,1040.26,1.351,15329.41
+Logistics|monthly charges|Corporate,Logistics,monthly charges,Corporate,1435.96,1040.26,1.38,16223.74
+Logistics|monthly charges|EMEA Ops,Logistics,monthly charges,EMEA Ops,1040.26,1040.26,1.0,0.0
+Logistics|monthly charges|Manufacturing,Logistics,monthly charges,Manufacturing,1239.54,1040.26,1.192,6376.91
+Logistics|monthly charges|North America Ops,Logistics,monthly charges,North America Ops,1662.24,1040.26,1.598,23013.21
+Logistics|monthly charges|R&D,Logistics,monthly charges,R&D,1240.49,1040.26,1.192,7408.36
+Logistics|net 30 invoice|APAC Ops,Logistics,net 30 invoice,APAC Ops,1153.84,1023.69,1.127,1561.88
+Logistics|net 30 invoice|Corporate,Logistics,net 30 invoice,Corporate,1072.24,1023.69,1.047,388.48
+Logistics|net 30 invoice|EMEA Ops,Logistics,net 30 invoice,EMEA Ops,3214.29,1023.69,3.14,28477.84
+Logistics|net 30 invoice|Manufacturing,Logistics,net 30 invoice,Manufacturing,1114.56,1023.69,1.089,2726.17
+Logistics|net 30 invoice|North America Ops,Logistics,net 30 invoice,North America Ops,1061.6,1023.69,1.037,606.59
+Logistics|net 30 invoice|R&D,Logistics,net 30 invoice,R&D,1023.69,1023.69,1.0,0.0
+Logistics|ocean container freight|APAC Ops,Logistics,ocean container freight,APAC Ops,1225.04,1047.0,1.17,30445.14
+Logistics|ocean container freight|Corporate,Logistics,ocean container freight,Corporate,1047.53,1047.0,1.001,92.35
+Logistics|ocean container freight|EMEA Ops,Logistics,ocean container freight,EMEA Ops,1199.87,1047.0,1.146,22319.13
+Logistics|ocean container freight|Manufacturing,Logistics,ocean container freight,Manufacturing,1183.75,1047.0,1.131,20786.3
+Logistics|ocean container freight|North America Ops,Logistics,ocean container freight,North America Ops,1064.16,1047.0,1.016,3312.15
+Logistics|ocean container freight|R&D,Logistics,ocean container freight,R&D,1047.0,1047.0,1.0,0.0
+Logistics|parcel delivery|APAC Ops,Logistics,parcel delivery,APAC Ops,1221.82,1044.4,1.17,33887.29
+Logistics|parcel delivery|Corporate,Logistics,parcel delivery,Corporate,1047.11,1044.4,1.003,557.57
+Logistics|parcel delivery|EMEA Ops,Logistics,parcel delivery,EMEA Ops,1165.59,1044.4,1.116,19026.55
+Logistics|parcel delivery|Manufacturing,Logistics,parcel delivery,Manufacturing,1223.47,1044.4,1.171,29009.08
+Logistics|parcel delivery|North America Ops,Logistics,parcel delivery,North America Ops,1044.4,1044.4,1.0,0.0
+Logistics|parcel delivery|R&D,Logistics,parcel delivery,R&D,1058.45,1044.4,1.013,1980.16
+Logistics|services per contract|APAC Ops,Logistics,services per contract,APAC Ops,1044.09,392.34,2.661,4562.25
+Logistics|services per contract|Corporate,Logistics,services per contract,Corporate,1014.42,392.34,2.586,6220.84
+Logistics|services per contract|EMEA Ops,Logistics,services per contract,EMEA Ops,1120.8,392.34,2.857,6556.14
+Logistics|services per contract|Manufacturing,Logistics,services per contract,Manufacturing,392.34,392.34,1.0,0.0
+Logistics|services per contract|North America Ops,Logistics,services per contract,North America Ops,1081.95,392.34,2.758,16550.57
+Logistics|services per contract|R&D,Logistics,services per contract,R&D,1055.22,392.34,2.69,8617.39
+MRO|hydraulic hose|APAC Ops,MRO,hydraulic hose,APAC Ops,195.08,168.2,1.16,2902.56
+MRO|hydraulic hose|Corporate,MRO,hydraulic hose,Corporate,168.52,168.2,1.002,47.53
+MRO|hydraulic hose|EMEA Ops,MRO,hydraulic hose,EMEA Ops,195.25,168.2,1.161,4571.65
+MRO|hydraulic hose|Manufacturing,MRO,hydraulic hose,Manufacturing,202.33,168.2,1.203,4880.18
+MRO|hydraulic hose|North America Ops,MRO,hydraulic hose,North America Ops,177.46,168.2,1.055,1314.15
+MRO|hydraulic hose|R&D,MRO,hydraulic hose,R&D,168.2,168.2,1.0,0.0
+MRO|invoice see attached|APAC Ops,MRO,invoice see attached,APAC Ops,445.22,165.05,2.698,4202.55
+MRO|invoice see attached|Corporate,MRO,invoice see attached,Corporate,165.05,165.05,1.0,0.0
+MRO|invoice see attached|EMEA Ops,MRO,invoice see attached,EMEA Ops,192.93,165.05,1.169,139.41
+MRO|invoice see attached|Manufacturing,MRO,invoice see attached,Manufacturing,184.4,165.05,1.117,425.76
+MRO|invoice see attached|North America Ops,MRO,invoice see attached,North America Ops,171.91,165.05,1.042,96.01
+MRO|invoice see attached|R&D,MRO,invoice see attached,R&D,179.49,165.05,1.088,57.77
+MRO|lubricant drum|APAC Ops,MRO,lubricant drum,APAC Ops,194.8,169.86,1.147,4165.72
+MRO|lubricant drum|Corporate,MRO,lubricant drum,Corporate,169.86,169.86,1.0,0.0
+MRO|lubricant drum|EMEA Ops,MRO,lubricant drum,EMEA Ops,196.46,169.86,1.157,2740.29
+MRO|lubricant drum|Manufacturing,MRO,lubricant drum,Manufacturing,196.2,169.86,1.155,2950.75
+MRO|lubricant drum|North America Ops,MRO,lubricant drum,North America Ops,178.91,169.86,1.053,1132.32
+MRO|lubricant drum|R&D,MRO,lubricant drum,R&D,170.97,169.86,1.007,183.45
+MRO|misc charges|APAC Ops,MRO,misc charges,APAC Ops,182.37,165.1,1.105,259.08
+MRO|misc charges|Corporate,MRO,misc charges,Corporate,165.1,165.1,1.0,0.0
+MRO|misc charges|EMEA Ops,MRO,misc charges,EMEA Ops,263.89,165.1,1.598,4050.41
+MRO|misc charges|North America Ops,MRO,misc charges,North America Ops,323.51,165.1,1.96,3326.69
+MRO|misc charges|R&D,MRO,misc charges,R&D,170.0,165.1,1.03,68.69
+MRO|monthly charges|Corporate,MRO,monthly charges,Corporate,177.75,165.86,1.072,118.85
+MRO|monthly charges|EMEA Ops,MRO,monthly charges,EMEA Ops,202.88,165.86,1.223,666.27
+MRO|monthly charges|Manufacturing,MRO,monthly charges,Manufacturing,215.31,165.86,1.298,593.37
+MRO|monthly charges|North America Ops,MRO,monthly charges,North America Ops,187.36,165.86,1.13,709.31
+MRO|monthly charges|R&D,MRO,monthly charges,R&D,165.86,165.86,1.0,0.0
+MRO|net 30 invoice|APAC Ops,MRO,net 30 invoice,APAC Ops,180.28,180.28,1.0,0.0
+MRO|net 30 invoice|Corporate,MRO,net 30 invoice,Corporate,180.58,180.28,1.002,5.02
+MRO|net 30 invoice|EMEA Ops,MRO,net 30 invoice,EMEA Ops,1364.76,180.28,7.57,18951.65
+MRO|net 30 invoice|Manufacturing,MRO,net 30 invoice,Manufacturing,198.17,180.28,1.099,626.29
+MRO|net 30 invoice|North America Ops,MRO,net 30 invoice,North America Ops,276.9,180.28,1.536,4251.49
+MRO|net 30 invoice|R&D,MRO,net 30 invoice,R&D,185.87,180.28,1.031,94.99
+MRO|pump repair kit|APAC Ops,MRO,pump repair kit,APAC Ops,191.17,163.46,1.17,4211.74
+MRO|pump repair kit|Corporate,MRO,pump repair kit,Corporate,170.53,163.46,1.043,925.79
+MRO|pump repair kit|EMEA Ops,MRO,pump repair kit,EMEA Ops,192.83,163.46,1.18,5784.94
+MRO|pump repair kit|Manufacturing,MRO,pump repair kit,Manufacturing,202.16,163.46,1.237,4875.62
+MRO|pump repair kit|North America Ops,MRO,pump repair kit,North America Ops,176.07,163.46,1.077,1727.25
+MRO|pump repair kit|R&D,MRO,pump repair kit,R&D,163.46,163.46,1.0,0.0
+MRO|replacement bearing|APAC Ops,MRO,replacement bearing,APAC Ops,196.97,164.41,1.198,4753.44
+MRO|replacement bearing|Corporate,MRO,replacement bearing,Corporate,164.41,164.41,1.0,0.0
+MRO|replacement bearing|EMEA Ops,MRO,replacement bearing,EMEA Ops,197.3,164.41,1.2,3091.93
+MRO|replacement bearing|Manufacturing,MRO,replacement bearing,Manufacturing,192.89,164.41,1.173,3103.98
+MRO|replacement bearing|North America Ops,MRO,replacement bearing,North America Ops,174.27,164.41,1.06,1655.92
+MRO|replacement bearing|R&D,MRO,replacement bearing,R&D,175.98,164.41,1.07,1585.62
+MRO|safety gloves box|APAC Ops,MRO,safety gloves box,APAC Ops,199.61,169.63,1.177,4197.85
+MRO|safety gloves box|Corporate,MRO,safety gloves box,Corporate,172.48,169.63,1.017,558.88
+MRO|safety gloves box|EMEA Ops,MRO,safety gloves box,EMEA Ops,194.68,169.63,1.148,3982.65
+MRO|safety gloves box|Manufacturing,MRO,safety gloves box,Manufacturing,200.74,169.63,1.183,2489.0
+MRO|safety gloves box|North America Ops,MRO,safety gloves box,North America Ops,169.63,169.63,1.0,0.0
+MRO|safety gloves box|R&D,MRO,safety gloves box,R&D,171.71,169.63,1.012,347.23
+MRO|services per contract|APAC Ops,MRO,services per contract,APAC Ops,191.98,164.15,1.17,1335.92
+MRO|services per contract|Corporate,MRO,services per contract,Corporate,180.2,164.15,1.098,385.38
+MRO|services per contract|EMEA Ops,MRO,services per contract,EMEA Ops,211.32,164.15,1.287,990.58
+MRO|services per contract|Manufacturing,MRO,services per contract,Manufacturing,279.12,164.15,1.7,1724.52
+MRO|services per contract|North America Ops,MRO,services per contract,North America Ops,289.27,164.15,1.762,5505.31
+MRO|services per contract|R&D,MRO,services per contract,R&D,164.15,164.15,1.0,0.0
+Marketing|digital ad campaign|APAC Ops,Marketing,digital ad campaign,APAC Ops,1975.8,1731.96,1.141,44865.05
+Marketing|digital ad campaign|Corporate,Marketing,digital ad campaign,Corporate,1752.46,1731.96,1.012,2172.85
+Marketing|digital ad campaign|EMEA Ops,Marketing,digital ad campaign,EMEA Ops,1910.55,1731.96,1.103,34108.96
+Marketing|digital ad campaign|Manufacturing,Marketing,digital ad campaign,Manufacturing,1954.51,1731.96,1.128,36052.41
+Marketing|digital ad campaign|North America Ops,Marketing,digital ad campaign,North America Ops,1731.96,1731.96,1.0,0.0
+Marketing|digital ad campaign|R&D,Marketing,digital ad campaign,R&D,1767.79,1731.96,1.021,5553.39
+Marketing|invoice see attached|APAC Ops,Marketing,invoice see attached,APAC Ops,3963.56,1505.37,2.633,2458.19
+Marketing|invoice see attached|Corporate,Marketing,invoice see attached,Corporate,1509.17,1505.37,1.003,57.02
+Marketing|invoice see attached|EMEA Ops,Marketing,invoice see attached,EMEA Ops,1725.27,1505.37,1.146,439.81
+Marketing|invoice see attached|Manufacturing,Marketing,invoice see attached,Manufacturing,1505.37,1505.37,1.0,0.0
+Marketing|invoice see attached|North America Ops,Marketing,invoice see attached,North America Ops,1757.8,1505.37,1.168,4796.23
+Marketing|invoice see attached|R&D,Marketing,invoice see attached,R&D,1686.77,1505.37,1.121,2176.84
+Marketing|misc charges|APAC Ops,Marketing,misc charges,APAC Ops,2853.48,1527.83,1.868,19884.64
+Marketing|misc charges|Corporate,Marketing,misc charges,Corporate,1667.22,1527.83,1.091,975.69
+Marketing|misc charges|EMEA Ops,Marketing,misc charges,EMEA Ops,1898.59,1527.83,1.243,14459.46
+Marketing|misc charges|Manufacturing,Marketing,misc charges,Manufacturing,1939.47,1527.83,1.269,8232.65
+Marketing|misc charges|North America Ops,Marketing,misc charges,North America Ops,1751.52,1527.83,1.146,7605.23
+Marketing|misc charges|R&D,Marketing,misc charges,R&D,1527.83,1527.83,1.0,0.0
+Marketing|monthly charges|APAC Ops,Marketing,monthly charges,APAC Ops,2005.92,1618.43,1.239,8912.35
+Marketing|monthly charges|Corporate,Marketing,monthly charges,Corporate,1634.18,1618.43,1.01,220.52
+Marketing|monthly charges|EMEA Ops,Marketing,monthly charges,EMEA Ops,1966.87,1618.43,1.215,7317.26
+Marketing|monthly charges|Manufacturing,Marketing,monthly charges,Manufacturing,2196.14,1618.43,1.357,6932.5
+Marketing|monthly charges|North America Ops,Marketing,monthly charges,North America Ops,1618.43,1618.43,1.0,0.0
+Marketing|monthly charges|R&D,Marketing,monthly charges,R&D,1653.42,1618.43,1.022,1294.82
+Marketing|net 30 invoice|APAC Ops,Marketing,net 30 invoice,APAC Ops,1540.29,1540.29,1.0,0.0
+Marketing|net 30 invoice|EMEA Ops,Marketing,net 30 invoice,EMEA Ops,1888.97,1540.29,1.226,7322.12
+Marketing|net 30 invoice|Manufacturing,Marketing,net 30 invoice,Manufacturing,2213.41,1540.29,1.437,10096.72
+Marketing|net 30 invoice|North America Ops,Marketing,net 30 invoice,North America Ops,1639.75,1540.29,1.065,2884.28
+Marketing|net 30 invoice|R&D,Marketing,net 30 invoice,R&D,1904.97,1540.29,1.237,364.68
+Marketing|printed brochures|APAC Ops,Marketing,printed brochures,APAC Ops,1966.03,1711.2,1.149,43320.33
+Marketing|printed brochures|Corporate,Marketing,printed brochures,Corporate,1736.85,1711.2,1.015,4027.03
+Marketing|printed brochures|EMEA Ops,Marketing,printed brochures,EMEA Ops,2032.39,1711.2,1.188,50104.2
+Marketing|printed brochures|Manufacturing,Marketing,printed brochures,Manufacturing,2019.31,1711.2,1.18,34199.18
+Marketing|printed brochures|North America Ops,Marketing,printed brochures,North America Ops,1714.69,1711.2,1.002,348.55
+Marketing|printed brochures|R&D,Marketing,printed brochures,R&D,1711.2,1711.2,1.0,0.0
+Marketing|promotional items|APAC Ops,Marketing,promotional items,APAC Ops,1906.64,1713.81,1.113,35095.12
+Marketing|promotional items|Corporate,Marketing,promotional items,Corporate,1713.81,1713.81,1.0,0.0
+Marketing|promotional items|EMEA Ops,Marketing,promotional items,EMEA Ops,1928.82,1713.81,1.125,33112.04
+Marketing|promotional items|Manufacturing,Marketing,promotional items,Manufacturing,1949.96,1713.81,1.138,30699.82
+Marketing|promotional items|North America Ops,Marketing,promotional items,North America Ops,1742.27,1713.81,1.017,4382.8
+Marketing|promotional items|R&D,Marketing,promotional items,R&D,1726.07,1713.81,1.007,1875.03
+Marketing|services per contract|APAC Ops,Marketing,services per contract,APAC Ops,1795.4,1416.2,1.268,6446.44
+Marketing|services per contract|Corporate,Marketing,services per contract,Corporate,1624.87,1416.2,1.147,6677.71
+Marketing|services per contract|EMEA Ops,Marketing,services per contract,EMEA Ops,1856.91,1416.2,1.311,11017.74
+Marketing|services per contract|Manufacturing,Marketing,services per contract,Manufacturing,2087.44,1416.2,1.474,21479.81
+Marketing|services per contract|North America Ops,Marketing,services per contract,North America Ops,1752.14,1416.2,1.237,6047.07
+Marketing|services per contract|R&D,Marketing,services per contract,R&D,1416.2,1416.2,1.0,0.0
+Marketing|trade show booth|APAC Ops,Marketing,trade show booth,APAC Ops,1973.8,1686.16,1.171,65581.9
+Marketing|trade show booth|Corporate,Marketing,trade show booth,Corporate,1755.81,1686.16,1.041,12189.49
+Marketing|trade show booth|EMEA Ops,Marketing,trade show booth,EMEA Ops,1939.23,1686.16,1.15,39733.02
+Marketing|trade show booth|Manufacturing,Marketing,trade show booth,Manufacturing,1986.76,1686.16,1.178,50802.08
+Marketing|trade show booth|North America Ops,Marketing,trade show booth,North America Ops,1751.57,1686.16,1.039,8241.65
+Marketing|trade show booth|R&D,Marketing,trade show booth,R&D,1686.16,1686.16,1.0,0.0
+Packaging|corrugated boxes|APAC Ops,Packaging,corrugated boxes,APAC Ops,344.7,306.66,1.124,3233.72
+Packaging|corrugated boxes|Corporate,Packaging,corrugated boxes,Corporate,306.66,306.66,1.0,0.0
+Packaging|corrugated boxes|EMEA Ops,Packaging,corrugated boxes,EMEA Ops,346.22,306.66,1.129,4115.13
+Packaging|corrugated boxes|Manufacturing,Packaging,corrugated boxes,Manufacturing,357.63,306.66,1.166,6524.45
+Packaging|corrugated boxes|North America Ops,Packaging,corrugated boxes,North America Ops,312.94,306.66,1.02,1081.07
+Packaging|corrugated boxes|R&D,Packaging,corrugated boxes,R&D,307.89,306.66,1.004,182.84
+Packaging|foam inserts|APAC Ops,Packaging,foam inserts,APAC Ops,335.97,296.05,1.135,5030.74
+Packaging|foam inserts|Corporate,Packaging,foam inserts,Corporate,299.0,296.05,1.01,330.74
+Packaging|foam inserts|EMEA Ops,Packaging,foam inserts,EMEA Ops,361.39,296.05,1.221,6925.99
+Packaging|foam inserts|Manufacturing,Packaging,foam inserts,Manufacturing,355.56,296.05,1.201,6010.45
+Packaging|foam inserts|North America Ops,Packaging,foam inserts,North America Ops,308.65,296.05,1.043,1196.88
+Packaging|foam inserts|R&D,Packaging,foam inserts,R&D,296.05,296.05,1.0,0.0
+Packaging|invoice see attached|APAC Ops,Packaging,invoice see attached,APAC Ops,994.39,276.55,3.596,11485.55
+Packaging|invoice see attached|Corporate,Packaging,invoice see attached,Corporate,276.55,276.55,1.0,0.0
+Packaging|invoice see attached|EMEA Ops,Packaging,invoice see attached,EMEA Ops,861.56,276.55,3.115,8775.19
+Packaging|invoice see attached|Manufacturing,Packaging,invoice see attached,Manufacturing,348.77,276.55,1.261,650.04
+Packaging|invoice see attached|North America Ops,Packaging,invoice see attached,North America Ops,754.12,276.55,2.727,10029.07
+Packaging|invoice see attached|R&D,Packaging,invoice see attached,R&D,1349.01,276.55,4.878,35391.25
+Packaging|misc charges|APAC Ops,Packaging,misc charges,APAC Ops,1355.61,303.43,4.468,22095.73
+Packaging|misc charges|Corporate,Packaging,misc charges,Corporate,303.43,303.43,1.0,0.0
+Packaging|misc charges|EMEA Ops,Packaging,misc charges,EMEA Ops,614.06,303.43,2.024,8697.66
+Packaging|misc charges|Manufacturing,Packaging,misc charges,Manufacturing,715.84,303.43,2.359,9072.9
+Packaging|misc charges|North America Ops,Packaging,misc charges,North America Ops,1201.72,303.43,3.96,7186.33
+Packaging|misc charges|R&D,Packaging,misc charges,R&D,458.56,303.43,1.511,4033.44
+Packaging|monthly charges|APAC Ops,Packaging,monthly charges,APAC Ops,363.18,289.36,1.255,811.96
+Packaging|monthly charges|Corporate,Packaging,monthly charges,Corporate,313.02,289.36,1.082,544.11
+Packaging|monthly charges|EMEA Ops,Packaging,monthly charges,EMEA Ops,467.28,289.36,1.615,5693.41
+Packaging|monthly charges|Manufacturing,Packaging,monthly charges,Manufacturing,396.22,289.36,1.369,854.86
+Packaging|monthly charges|North America Ops,Packaging,monthly charges,North America Ops,309.65,289.36,1.07,507.2
+Packaging|monthly charges|R&D,Packaging,monthly charges,R&D,289.36,289.36,1.0,0.0
+Packaging|net 30 invoice|APAC Ops,Packaging,net 30 invoice,APAC Ops,365.87,302.91,1.208,314.81
+Packaging|net 30 invoice|Corporate,Packaging,net 30 invoice,Corporate,526.48,302.91,1.738,10060.64
+Packaging|net 30 invoice|EMEA Ops,Packaging,net 30 invoice,EMEA Ops,321.97,302.91,1.063,590.88
+Packaging|net 30 invoice|Manufacturing,Packaging,net 30 invoice,Manufacturing,302.91,302.91,1.0,0.0
+Packaging|net 30 invoice|North America Ops,Packaging,net 30 invoice,North America Ops,334.96,302.91,1.106,993.66
+Packaging|net 30 invoice|R&D,Packaging,net 30 invoice,R&D,873.94,302.91,2.885,7423.46
+Packaging|pallet wood|APAC Ops,Packaging,pallet wood,APAC Ops,352.88,290.95,1.213,5326.66
+Packaging|pallet wood|Corporate,Packaging,pallet wood,Corporate,311.01,290.95,1.069,1324.0
+Packaging|pallet wood|EMEA Ops,Packaging,pallet wood,EMEA Ops,358.36,290.95,1.232,8359.15
+Packaging|pallet wood|Manufacturing,Packaging,pallet wood,Manufacturing,357.83,290.95,1.23,9698.19
+Packaging|pallet wood|North America Ops,Packaging,pallet wood,North America Ops,290.95,290.95,1.0,0.0
+Packaging|pallet wood|R&D,Packaging,pallet wood,R&D,305.67,290.95,1.051,1811.25
+Packaging|services per contract|APAC Ops,Packaging,services per contract,APAC Ops,365.26,365.26,1.0,0.0
+Packaging|services per contract|Corporate,Packaging,services per contract,Corporate,817.56,365.26,2.238,21710.45
+Packaging|services per contract|EMEA Ops,Packaging,services per contract,EMEA Ops,516.47,365.26,1.414,4536.32
+Packaging|services per contract|Manufacturing,Packaging,services per contract,Manufacturing,637.25,365.26,1.745,9247.83
+Packaging|services per contract|R&D,Packaging,services per contract,R&D,981.44,365.26,2.687,20950.33
+Packaging|shipping labels|APAC Ops,Packaging,shipping labels,APAC Ops,358.68,305.06,1.176,5147.76
+Packaging|shipping labels|Corporate,Packaging,shipping labels,Corporate,310.12,305.06,1.017,587.0
+Packaging|shipping labels|EMEA Ops,Packaging,shipping labels,EMEA Ops,353.26,305.06,1.158,5350.45
+Packaging|shipping labels|Manufacturing,Packaging,shipping labels,Manufacturing,361.96,305.06,1.187,8307.99
+Packaging|shipping labels|North America Ops,Packaging,shipping labels,North America Ops,305.06,305.06,1.0,0.0
+Packaging|shipping labels|R&D,Packaging,shipping labels,R&D,311.82,305.06,1.022,777.3
+Packaging|stretch wrap roll|APAC Ops,Packaging,stretch wrap roll,APAC Ops,348.28,309.08,1.127,4193.68
+Packaging|stretch wrap roll|Corporate,Packaging,stretch wrap roll,Corporate,311.16,309.08,1.007,230.7
+Packaging|stretch wrap roll|EMEA Ops,Packaging,stretch wrap roll,EMEA Ops,343.37,309.08,1.111,4937.03
+Packaging|stretch wrap roll|Manufacturing,Packaging,stretch wrap roll,Manufacturing,352.36,309.08,1.14,5279.61
+Packaging|stretch wrap roll|North America Ops,Packaging,stretch wrap roll,North America Ops,315.2,309.08,1.02,733.97
+Packaging|stretch wrap roll|R&D,Packaging,stretch wrap roll,R&D,309.08,309.08,1.0,0.0
+Professional Services|audit services|APAC Ops,Professional Services,audit services,APAC Ops,3662.66,3230.45,1.134,9940.88
+Professional Services|audit services|Corporate,Professional Services,audit services,Corporate,3353.31,3230.45,1.038,13514.01
+Professional Services|audit services|EMEA Ops,Professional Services,audit services,EMEA Ops,3699.46,3230.45,1.145,42210.6
+Professional Services|audit services|Manufacturing,Professional Services,audit services,Manufacturing,3765.24,3230.45,1.166,21391.6
+Professional Services|audit services|North America Ops,Professional Services,audit services,North America Ops,3373.71,3230.45,1.044,18766.35
+Professional Services|audit services|R&D,Professional Services,audit services,R&D,3230.45,3230.45,1.0,0.0
+Professional Services|consulting hours|APAC Ops,Professional Services,consulting hours,APAC Ops,3528.13,3166.37,1.114,15193.93
+Professional Services|consulting hours|Corporate,Professional Services,consulting hours,Corporate,3389.69,3166.37,1.071,9602.78
+Professional Services|consulting hours|EMEA Ops,Professional Services,consulting hours,EMEA Ops,3520.28,3166.37,1.112,16633.77
+Professional Services|consulting hours|Manufacturing,Professional Services,consulting hours,Manufacturing,3604.14,3166.37,1.138,36334.65
+Professional Services|consulting hours|North America Ops,Professional Services,consulting hours,North America Ops,3166.37,3166.37,1.0,0.0
+Professional Services|consulting hours|R&D,Professional Services,consulting hours,R&D,3310.94,3166.37,1.046,7806.97
+Professional Services|contract staffing hours|APAC Ops,Professional Services,contract staffing hours,APAC Ops,3869.13,3147.16,1.229,15161.27
+Professional Services|contract staffing hours|Corporate,Professional Services,contract staffing hours,Corporate,3219.63,3147.16,1.023,6956.41
+Professional Services|contract staffing hours|EMEA Ops,Professional Services,contract staffing hours,EMEA Ops,3735.89,3147.16,1.187,62993.54
+Professional Services|contract staffing hours|Manufacturing,Professional Services,contract staffing hours,Manufacturing,3704.45,3147.16,1.177,38452.9
+Professional Services|contract staffing hours|North America Ops,Professional Services,contract staffing hours,North America Ops,3147.16,3147.16,1.0,0.0
+Professional Services|contract staffing hours|R&D,Professional Services,contract staffing hours,R&D,3300.51,3147.16,1.049,8280.67
+Professional Services|invoice see attached|APAC Ops,Professional Services,invoice see attached,APAC Ops,4024.91,2897.25,1.389,12404.26
+Professional Services|invoice see attached|Corporate,Professional Services,invoice see attached,Corporate,3237.87,2897.25,1.118,2043.72
+Professional Services|invoice see attached|EMEA Ops,Professional Services,invoice see attached,EMEA Ops,3345.46,2897.25,1.155,5378.56
+Professional Services|invoice see attached|Manufacturing,Professional Services,invoice see attached,Manufacturing,3650.55,2897.25,1.26,2259.9
+Professional Services|invoice see attached|North America Ops,Professional Services,invoice see attached,North America Ops,3321.5,2897.25,1.146,4666.77
+Professional Services|invoice see attached|R&D,Professional Services,invoice see attached,R&D,2897.25,2897.25,1.0,0.0
+Professional Services|legal review|APAC Ops,Professional Services,legal review,APAC Ops,3651.67,3202.98,1.14,23780.55
+Professional Services|legal review|Corporate,Professional Services,legal review,Corporate,3249.41,3202.98,1.014,3714.33
+Professional Services|legal review|EMEA Ops,Professional Services,legal review,EMEA Ops,3751.2,3202.98,1.171,70172.6
+Professional Services|legal review|Manufacturing,Professional Services,legal review,Manufacturing,3957.69,3202.98,1.236,37735.73
+Professional Services|legal review|North America Ops,Professional Services,legal review,North America Ops,3202.98,3202.98,1.0,0.0
+Professional Services|legal review|R&D,Professional Services,legal review,R&D,3301.44,3202.98,1.031,8369.66
+Professional Services|misc charges|APAC Ops,Professional Services,misc charges,APAC Ops,3859.17,2763.38,1.397,17532.66
+Professional Services|misc charges|Corporate,Professional Services,misc charges,Corporate,2763.38,2763.38,1.0,0.0
+Professional Services|misc charges|EMEA Ops,Professional Services,misc charges,EMEA Ops,3811.08,2763.38,1.379,3143.1
+Professional Services|misc charges|Manufacturing,Professional Services,misc charges,Manufacturing,4254.62,2763.38,1.54,8947.44
+Professional Services|misc charges|R&D,Professional Services,misc charges,R&D,3158.02,2763.38,1.143,7103.56
+Professional Services|monthly charges|APAC Ops,Professional Services,monthly charges,APAC Ops,3607.67,3352.96,1.076,2547.16
+Professional Services|monthly charges|Corporate,Professional Services,monthly charges,Corporate,3447.37,3352.96,1.028,1416.17
+Professional Services|monthly charges|EMEA Ops,Professional Services,monthly charges,EMEA Ops,3863.43,3352.96,1.152,9188.45
+Professional Services|monthly charges|North America Ops,Professional Services,monthly charges,North America Ops,3352.96,3352.96,1.0,0.0
+Professional Services|monthly charges|R&D,Professional Services,monthly charges,R&D,3579.25,3352.96,1.067,1131.47
+Professional Services|net 30 invoice|Corporate,Professional Services,net 30 invoice,Corporate,3189.44,3189.44,1.0,0.0
+Professional Services|net 30 invoice|EMEA Ops,Professional Services,net 30 invoice,EMEA Ops,3648.21,3189.44,1.144,9175.57
+Professional Services|net 30 invoice|Manufacturing,Professional Services,net 30 invoice,Manufacturing,4114.31,3189.44,1.29,3699.5
+Professional Services|net 30 invoice|R&D,Professional Services,net 30 invoice,R&D,3344.8,3189.44,1.049,310.74
+Professional Services|services per contract|Corporate,Professional Services,services per contract,Corporate,3011.38,3011.38,1.0,0.0
+Professional Services|services per contract|EMEA Ops,Professional Services,services per contract,EMEA Ops,3919.85,3011.38,1.302,8176.2
+Professional Services|services per contract|North America Ops,Professional Services,services per contract,North America Ops,3413.13,3011.38,1.133,3615.71
+Professional Services|services per contract|R&D,Professional Services,services per contract,R&D,3378.04,3011.38,1.122,8799.73
+Raw Materials|aluminum sheet|APAC Ops,Raw Materials,aluminum sheet,APAC Ops,4512.17,4017.99,1.123,93400.36
+Raw Materials|aluminum sheet|Corporate,Raw Materials,aluminum sheet,Corporate,4081.21,4017.99,1.016,14415.33
+Raw Materials|aluminum sheet|EMEA Ops,Raw Materials,aluminum sheet,EMEA Ops,4575.51,4017.99,1.139,119309.88
+Raw Materials|aluminum sheet|Manufacturing,Raw Materials,aluminum sheet,Manufacturing,4536.5,4017.99,1.129,92296.26
+Raw Materials|aluminum sheet|North America Ops,Raw Materials,aluminum sheet,North America Ops,4067.48,4017.99,1.012,10739.19
+Raw Materials|aluminum sheet|R&D,Raw Materials,aluminum sheet,R&D,4017.99,4017.99,1.0,0.0
+Raw Materials|copper wire spool|APAC Ops,Raw Materials,copper wire spool,APAC Ops,4491.15,3947.16,1.138,106077.89
+Raw Materials|copper wire spool|Corporate,Raw Materials,copper wire spool,Corporate,3947.16,3947.16,1.0,0.0
+Raw Materials|copper wire spool|EMEA Ops,Raw Materials,copper wire spool,EMEA Ops,4664.82,3947.16,1.182,153578.68
+Raw Materials|copper wire spool|Manufacturing,Raw Materials,copper wire spool,Manufacturing,4753.23,3947.16,1.204,165245.64
+Raw Materials|copper wire spool|North America Ops,Raw Materials,copper wire spool,North America Ops,4092.61,3947.16,1.037,30109.08
+Raw Materials|copper wire spool|R&D,Raw Materials,copper wire spool,R&D,4026.05,3947.16,1.02,12385.4
+Raw Materials|invoice see attached|APAC Ops,Raw Materials,invoice see attached,APAC Ops,4730.72,3882.46,1.218,25447.74
+Raw Materials|invoice see attached|EMEA Ops,Raw Materials,invoice see attached,EMEA Ops,4728.48,3882.46,1.218,42301.18
+Raw Materials|invoice see attached|Manufacturing,Raw Materials,invoice see attached,Manufacturing,4004.9,3882.46,1.032,5509.69
+Raw Materials|invoice see attached|North America Ops,Raw Materials,invoice see attached,North America Ops,3882.46,3882.46,1.0,0.0
+Raw Materials|invoice see attached|R&D,Raw Materials,invoice see attached,R&D,3887.49,3882.46,1.001,171.21
+Raw Materials|misc charges|APAC Ops,Raw Materials,misc charges,APAC Ops,4510.12,2299.93,1.961,55254.86
+Raw Materials|misc charges|Corporate,Raw Materials,misc charges,Corporate,4124.75,2299.93,1.793,43795.62
+Raw Materials|misc charges|EMEA Ops,Raw Materials,misc charges,EMEA Ops,4431.09,2299.93,1.927,57541.31
+Raw Materials|misc charges|Manufacturing,Raw Materials,misc charges,Manufacturing,4496.36,2299.93,1.955,50517.9
+Raw Materials|misc charges|North America Ops,Raw Materials,misc charges,North America Ops,3985.74,2299.93,1.733,23601.42
+Raw Materials|misc charges|R&D,Raw Materials,misc charges,R&D,2299.93,2299.93,1.0,0.0
+Raw Materials|monthly charges|APAC Ops,Raw Materials,monthly charges,APAC Ops,4435.77,3737.85,1.187,34896.3
+Raw Materials|monthly charges|Corporate,Raw Materials,monthly charges,Corporate,3737.85,3737.85,1.0,0.0
+Raw Materials|monthly charges|EMEA Ops,Raw Materials,monthly charges,EMEA Ops,4570.29,3737.85,1.223,30800.17
+Raw Materials|monthly charges|Manufacturing,Raw Materials,monthly charges,Manufacturing,4477.29,3737.85,1.198,29577.76
+Raw Materials|monthly charges|North America Ops,Raw Materials,monthly charges,North America Ops,3838.65,3737.85,1.027,5241.54
+Raw Materials|monthly charges|R&D,Raw Materials,monthly charges,R&D,4185.32,3737.85,1.12,10739.25
+Raw Materials|net 30 invoice|APAC Ops,Raw Materials,net 30 invoice,APAC Ops,4602.8,3288.16,1.4,61788.39
+Raw Materials|net 30 invoice|Corporate,Raw Materials,net 30 invoice,Corporate,3925.0,3288.16,1.194,10826.39
+Raw Materials|net 30 invoice|EMEA Ops,Raw Materials,net 30 invoice,EMEA Ops,4366.06,3288.16,1.328,11856.92
+Raw Materials|net 30 invoice|Manufacturing,Raw Materials,net 30 invoice,Manufacturing,4488.5,3288.16,1.365,51614.79
+Raw Materials|net 30 invoice|North America Ops,Raw Materials,net 30 invoice,North America Ops,3849.79,3288.16,1.171,17972.31
+Raw Materials|net 30 invoice|R&D,Raw Materials,net 30 invoice,R&D,3288.16,3288.16,1.0,0.0
+Raw Materials|resin pellets|APAC Ops,Raw Materials,resin pellets,APAC Ops,4634.33,3965.12,1.169,92351.9
+Raw Materials|resin pellets|Corporate,Raw Materials,resin pellets,Corporate,3965.12,3965.12,1.0,0.0
+Raw Materials|resin pellets|EMEA Ops,Raw Materials,resin pellets,EMEA Ops,4557.34,3965.12,1.149,119629.04
+Raw Materials|resin pellets|Manufacturing,Raw Materials,resin pellets,Manufacturing,4606.74,3965.12,1.162,98168.5
+Raw Materials|resin pellets|North America Ops,Raw Materials,resin pellets,North America Ops,4056.62,3965.12,1.023,13907.55
+Raw Materials|resin pellets|R&D,Raw Materials,resin pellets,R&D,4006.46,3965.12,1.01,10004.55
+Raw Materials|services per contract|APAC Ops,Raw Materials,services per contract,APAC Ops,4815.1,3743.38,1.286,27864.87
+Raw Materials|services per contract|Corporate,Raw Materials,services per contract,Corporate,3743.38,3743.38,1.0,0.0
+Raw Materials|services per contract|EMEA Ops,Raw Materials,services per contract,EMEA Ops,3839.59,3743.38,1.026,3944.74
+Raw Materials|services per contract|Manufacturing,Raw Materials,services per contract,Manufacturing,4571.37,3743.38,1.221,18215.79
+Raw Materials|services per contract|North America Ops,Raw Materials,services per contract,North America Ops,4218.52,3743.38,1.127,9502.75
+Raw Materials|services per contract|R&D,Raw Materials,services per contract,R&D,4323.13,3743.38,1.155,12174.71
+Raw Materials|steel coil|APAC Ops,Raw Materials,steel coil,APAC Ops,4554.41,3924.5,1.161,161886.43
+Raw Materials|steel coil|Corporate,Raw Materials,steel coil,Corporate,3924.5,3924.5,1.0,0.0
+Raw Materials|steel coil|EMEA Ops,Raw Materials,steel coil,EMEA Ops,4648.75,3924.5,1.185,180338.4
+Raw Materials|steel coil|Manufacturing,Raw Materials,steel coil,Manufacturing,4638.02,3924.5,1.182,109882.08
+Raw Materials|steel coil|North America Ops,Raw Materials,steel coil,North America Ops,4035.66,3924.5,1.028,18119.41
+Raw Materials|steel coil|R&D,Raw Materials,steel coil,R&D,3991.77,3924.5,1.017,12310.25
+Software|annual license renewal|APAC Ops,Software,annual license renewal,APAC Ops,2818.75,2329.26,1.21,71464.76
+Software|annual license renewal|Corporate,Software,annual license renewal,Corporate,2547.94,2329.26,1.094,20773.91
+Software|annual license renewal|EMEA Ops,Software,annual license renewal,EMEA Ops,2790.89,2329.26,1.198,45700.87
+Software|annual license renewal|Manufacturing,Software,annual license renewal,Manufacturing,2879.96,2329.26,1.236,74344.13
+Software|annual license renewal|North America Ops,Software,annual license renewal,North America Ops,2487.7,2329.26,1.068,14576.47
+Software|annual license renewal|R&D,Software,annual license renewal,R&D,2329.26,2329.26,1.0,0.0
+Software|cloud storage plan|APAC Ops,Software,cloud storage plan,APAC Ops,2785.82,2457.46,1.134,35463.46
+Software|cloud storage plan|Corporate,Software,cloud storage plan,Corporate,2507.47,2457.46,1.02,4650.66
+Software|cloud storage plan|EMEA Ops,Software,cloud storage plan,EMEA Ops,2845.07,2457.46,1.158,51552.05
+Software|cloud storage plan|Manufacturing,Software,cloud storage plan,Manufacturing,2946.2,2457.46,1.199,68423.22
+Software|cloud storage plan|North America Ops,Software,cloud storage plan,North America Ops,2495.82,2457.46,1.016,4949.03
+Software|cloud storage plan|R&D,Software,cloud storage plan,R&D,2457.46,2457.46,1.0,0.0
+Software|invoice see attached|APAC Ops,Software,invoice see attached,APAC Ops,2966.85,2215.56,1.339,12772.06
+Software|invoice see attached|Corporate,Software,invoice see attached,Corporate,2610.85,2215.56,1.178,5138.87
+Software|invoice see attached|EMEA Ops,Software,invoice see attached,EMEA Ops,2448.94,2215.56,1.105,3500.82
+Software|invoice see attached|Manufacturing,Software,invoice see attached,Manufacturing,2830.56,2215.56,1.278,15375.05
+Software|invoice see attached|North America Ops,Software,invoice see attached,North America Ops,2433.74,2215.56,1.098,2399.99
+Software|invoice see attached|R&D,Software,invoice see attached,R&D,2215.56,2215.56,1.0,0.0
+Software|misc charges|APAC Ops,Software,misc charges,APAC Ops,2265.13,2211.77,1.024,1173.97
+Software|misc charges|Corporate,Software,misc charges,Corporate,2788.88,2211.77,1.261,4616.91
+Software|misc charges|EMEA Ops,Software,misc charges,EMEA Ops,2536.93,2211.77,1.147,2601.27
+Software|misc charges|Manufacturing,Software,misc charges,Manufacturing,2211.77,2211.77,1.0,0.0
+Software|misc charges|North America Ops,Software,misc charges,North America Ops,2297.09,2211.77,1.039,1109.24
+Software|misc charges|R&D,Software,misc charges,R&D,2222.64,2211.77,1.005,500.24
+Software|monthly charges|APAC Ops,Software,monthly charges,APAC Ops,2734.23,2155.5,1.268,9259.64
+Software|monthly charges|Corporate,Software,monthly charges,Corporate,2605.84,2155.5,1.209,13510.27
+Software|monthly charges|EMEA Ops,Software,monthly charges,EMEA Ops,2294.91,2155.5,1.065,2230.48
+Software|monthly charges|Manufacturing,Software,monthly charges,Manufacturing,3191.49,2155.5,1.481,9323.94
+Software|monthly charges|North America Ops,Software,monthly charges,North America Ops,2155.5,2155.5,1.0,0.0
+Software|monthly charges|R&D,Software,monthly charges,R&D,2349.52,2155.5,1.09,10477.17
+Software|net 30 invoice|APAC Ops,Software,net 30 invoice,APAC Ops,3004.26,1693.37,1.774,10487.1
+Software|net 30 invoice|EMEA Ops,Software,net 30 invoice,EMEA Ops,1693.37,1693.37,1.0,0.0
+Software|net 30 invoice|Manufacturing,Software,net 30 invoice,Manufacturing,2548.42,1693.37,1.505,40187.13
+Software|net 30 invoice|North America Ops,Software,net 30 invoice,North America Ops,2844.54,1693.37,1.68,6907.01
+Software|net 30 invoice|R&D,Software,net 30 invoice,R&D,2273.41,1693.37,1.343,3480.23
+Software|saas subscription seats|APAC Ops,Software,saas subscription seats,APAC Ops,2765.74,2420.71,1.143,23461.91
+Software|saas subscription seats|Corporate,Software,saas subscription seats,Corporate,2459.82,2420.71,1.016,3050.52
+Software|saas subscription seats|EMEA Ops,Software,saas subscription seats,EMEA Ops,2776.36,2420.71,1.147,33786.3
+Software|saas subscription seats|Manufacturing,Software,saas subscription seats,Manufacturing,2901.46,2420.71,1.199,69708.01
+Software|saas subscription seats|North America Ops,Software,saas subscription seats,North America Ops,2420.71,2420.71,1.0,0.0
+Software|saas subscription seats|R&D,Software,saas subscription seats,R&D,2495.49,2420.71,1.031,13534.58
+Software|security software license|APAC Ops,Software,security software license,APAC Ops,2795.71,2447.73,1.142,36537.77
+Software|security software license|Corporate,Software,security software license,Corporate,2472.04,2447.73,1.01,2503.84
+Software|security software license|EMEA Ops,Software,security software license,EMEA Ops,2847.13,2447.73,1.163,33549.08
+Software|security software license|Manufacturing,Software,security software license,Manufacturing,2824.02,2447.73,1.154,33866.04
+Software|security software license|North America Ops,Software,security software license,North America Ops,2505.64,2447.73,1.024,8569.42
+Software|security software license|R&D,Software,security software license,R&D,2447.73,2447.73,1.0,0.0
+Software|services per contract|APAC Ops,Software,services per contract,APAC Ops,2619.42,2165.82,1.209,907.2
+Software|services per contract|Corporate,Software,services per contract,Corporate,2362.57,2165.82,1.091,4525.27
+Software|services per contract|EMEA Ops,Software,services per contract,EMEA Ops,2165.82,2165.82,1.0,0.0
+Software|services per contract|Manufacturing,Software,services per contract,Manufacturing,2999.94,2165.82,1.385,20853.0
+Software|services per contract|R&D,Software,services per contract,R&D,2458.52,2165.82,1.135,10830.01
+Travel|airfare|APAC Ops,Travel,airfare,APAC Ops,698.5,626.36,1.115,9666.36
+Travel|airfare|Corporate,Travel,airfare,Corporate,639.81,626.36,1.021,1895.85
+Travel|airfare|EMEA Ops,Travel,airfare,EMEA Ops,721.15,626.36,1.151,17440.54
+Travel|airfare|Manufacturing,Travel,airfare,Manufacturing,700.56,626.36,1.118,12985.37
+Travel|airfare|North America Ops,Travel,airfare,North America Ops,632.6,626.36,1.01,848.07
+Travel|airfare|R&D,Travel,airfare,R&D,626.36,626.36,1.0,0.0
+Travel|car rental|APAC Ops,Travel,car rental,APAC Ops,694.63,606.82,1.145,15893.11
+Travel|car rental|Corporate,Travel,car rental,Corporate,606.82,606.82,1.0,0.0
+Travel|car rental|EMEA Ops,Travel,car rental,EMEA Ops,713.51,606.82,1.176,23149.63
+Travel|car rental|Manufacturing,Travel,car rental,Manufacturing,706.77,606.82,1.165,16190.56
+Travel|car rental|North America Ops,Travel,car rental,North America Ops,618.11,606.82,1.019,2210.94
+Travel|car rental|R&D,Travel,car rental,R&D,615.84,606.82,1.015,1136.48
+Travel|conference registration|APAC Ops,Travel,conference registration,APAC Ops,688.14,593.31,1.16,13371.46
+Travel|conference registration|Corporate,Travel,conference registration,Corporate,593.31,593.31,1.0,0.0
+Travel|conference registration|EMEA Ops,Travel,conference registration,EMEA Ops,716.94,593.31,1.208,20027.83
+Travel|conference registration|Manufacturing,Travel,conference registration,Manufacturing,712.0,593.31,1.2,15785.77
+Travel|conference registration|North America Ops,Travel,conference registration,North America Ops,618.8,593.31,1.043,4638.15
+Travel|conference registration|R&D,Travel,conference registration,R&D,623.75,593.31,1.051,4627.45
+Travel|hotel stay|APAC Ops,Travel,hotel stay,APAC Ops,703.69,597.38,1.178,11800.51
+Travel|hotel stay|Corporate,Travel,hotel stay,Corporate,597.38,597.38,1.0,0.0
+Travel|hotel stay|EMEA Ops,Travel,hotel stay,EMEA Ops,733.94,597.38,1.229,21986.79
+Travel|hotel stay|Manufacturing,Travel,hotel stay,Manufacturing,703.16,597.38,1.177,17136.91
+Travel|hotel stay|North America Ops,Travel,hotel stay,North America Ops,643.29,597.38,1.077,5600.93
+Travel|hotel stay|R&D,Travel,hotel stay,R&D,645.88,597.38,1.081,7469.16
+Travel|invoice see attached|APAC Ops,Travel,invoice see attached,APAC Ops,679.14,444.86,1.527,4216.94
+Travel|invoice see attached|Corporate,Travel,invoice see attached,Corporate,618.37,444.86,1.39,1041.04
+Travel|invoice see attached|EMEA Ops,Travel,invoice see attached,EMEA Ops,726.77,444.86,1.634,3382.84
+Travel|invoice see attached|Manufacturing,Travel,invoice see attached,Manufacturing,733.27,444.86,1.648,3172.5
+Travel|invoice see attached|North America Ops,Travel,invoice see attached,North America Ops,444.86,444.86,1.0,0.0
+Travel|invoice see attached|R&D,Travel,invoice see attached,R&D,577.18,444.86,1.297,396.95
+Travel|misc charges|APAC Ops,Travel,misc charges,APAC Ops,2013.59,543.73,3.703,20577.95
+Travel|misc charges|Corporate,Travel,misc charges,Corporate,660.38,543.73,1.215,1166.5
+Travel|misc charges|EMEA Ops,Travel,misc charges,EMEA Ops,578.05,543.73,1.063,1269.81
+Travel|misc charges|Manufacturing,Travel,misc charges,Manufacturing,702.48,543.73,1.292,7778.56
+Travel|misc charges|North America Ops,Travel,misc charges,North America Ops,543.73,543.73,1.0,0.0
+Travel|misc charges|R&D,Travel,misc charges,R&D,590.6,543.73,1.086,1733.95
+Travel|monthly charges|APAC Ops,Travel,monthly charges,APAC Ops,634.49,460.22,1.379,697.08
+Travel|monthly charges|Corporate,Travel,monthly charges,Corporate,523.57,460.22,1.138,190.06
+Travel|monthly charges|EMEA Ops,Travel,monthly charges,EMEA Ops,1329.64,460.22,2.889,30429.76
+Travel|monthly charges|Manufacturing,Travel,monthly charges,Manufacturing,644.27,460.22,1.4,7730.01
+Travel|monthly charges|North America Ops,Travel,monthly charges,North America Ops,646.75,460.22,1.405,2984.42
+Travel|monthly charges|R&D,Travel,monthly charges,R&D,460.22,460.22,1.0,0.0
+Travel|net 30 invoice|APAC Ops,Travel,net 30 invoice,APAC Ops,637.21,588.88,1.082,1401.65
+Travel|net 30 invoice|Corporate,Travel,net 30 invoice,Corporate,622.9,588.88,1.058,1463.07
+Travel|net 30 invoice|EMEA Ops,Travel,net 30 invoice,EMEA Ops,734.87,588.88,1.248,2481.86
+Travel|net 30 invoice|Manufacturing,Travel,net 30 invoice,Manufacturing,810.4,588.88,1.376,2215.22
+Travel|net 30 invoice|North America Ops,Travel,net 30 invoice,North America Ops,588.88,588.88,1.0,0.0
+Travel|net 30 invoice|R&D,Travel,net 30 invoice,R&D,660.39,588.88,1.121,4433.67
+Travel|services per contract|APAC Ops,Travel,services per contract,APAC Ops,723.83,393.63,1.839,10566.36
+Travel|services per contract|Corporate,Travel,services per contract,Corporate,574.41,393.63,1.459,3796.44
+Travel|services per contract|EMEA Ops,Travel,services per contract,EMEA Ops,393.63,393.63,1.0,0.0
+Travel|services per contract|Manufacturing,Travel,services per contract,Manufacturing,663.49,393.63,1.686,8365.63
+Travel|services per contract|North America Ops,Travel,services per contract,North America Ops,539.77,393.63,1.371,4530.33
+Travel|services per contract|R&D,Travel,services per contract,R&D,643.34,393.63,1.634,1248.55
