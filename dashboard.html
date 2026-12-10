@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Spend Analytics</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>body{font-family:Arial,sans-serif;max-width:1000px;margin:30px auto;color:#222}h1{color:#1F3864}
+.k{display:flex;gap:16px;margin:16px 0}.k div{flex:1;border:1px solid #ddd;padding:12px;border-radius:6px}.k b{font-size:22px;display:block}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:7px}th{background:#1F3864;color:#fff}</style></head><body>
+<h1>Procurement Spend Analytics (simulated data)</h1>
+<div class="k"><div><b>$167M</b>total spend</div><div><b>3,297 to 98</b>supplier names to records</div>
+<div><b>98.3%</b>accuracy classifying 13,112 uncategorized lines</div><div><b>$13.2M</b>savings opportunity</div></div>
+<canvas id="c" height="120"></canvas>
+<h2>Spend and savings by category</h2>
+<table><tr><th>Category</th><th>Spend</th><th>Suppliers</th><th>Bought without PO</th><th>Price harmonization</th><th>Supplier consolidation</th></tr><tr><td>Facilities</td><td>$44.7M</td><td>16</td><td>18.4%</td><td>$2.10M</td><td>$0.35M</td></tr><tr><td>Raw Materials</td><td>$39.4M</td><td>19</td><td>19.0%</td><td>$2.26M</td><td>$1.26M</td></tr><tr><td>IT Hardware</td><td>$25.3M</td><td>18</td><td>17.7%</td><td>$1.28M</td><td>$0.43M</td></tr><tr><td>Software</td><td>$14.2M</td><td>15</td><td>18.7%</td><td>$0.84M</td><td>$0.63M</td></tr><tr><td>Marketing</td><td>$13.9M</td><td>13</td><td>16.4%</td><td>$0.69M</td><td>$0.40M</td></tr><tr><td>Professional Services</td><td>$11.5M</td><td>7</td><td>16.5%</td><td>$0.58M</td><td>$0.30M</td></tr><tr><td>Logistics</td><td>$9.2M</td><td>16</td><td>18.8%</td><td>$0.53M</td><td>$0.40M</td></tr><tr><td>Travel</td><td>$5.1M</td><td>12</td><td>19.2%</td><td>$0.35M</td><td>$0.19M</td></tr><tr><td>Packaging</td><td>$2.5M</td><td>16</td><td>18.4%</td><td>$0.30M</td><td>$0.14M</td></tr><tr><td>MRO</td><td>$1.6M</td><td>16</td><td>18.4%</td><td>$0.12M</td><td>$0.07M</td></tr></table>
+<script>new Chart(document.getElementById('c'),{type:'bar',data:{labels:["Facilities", "Raw Materials", "IT Hardware", "Software", "Marketing", "Professional Services", "Logistics", "Travel", "Packaging", "MRO"],datasets:[
+{label:'Price harmonization',data:[2104847.0, 2255313.0, 1276446.0, 842633.0, 694565.0, 578554.0, 525624.0, 351133.0, 298354.0, 116766.0],backgroundColor:'#1F3864'},
+{label:'Supplier consolidation',data:[350599.0, 1262108.0, 434119.0, 634628.0, 403479.0, 297707.0, 403428.0, 187443.0, 137381.0, 72133.0],backgroundColor:'#7FA7D9'}]},
+options:{scales:{x:{stacked:true},y:{stacked:true}}}});</script></body></html>

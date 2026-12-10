@@ -1,0 +1,186 @@
+{
+  "invoice_lines": 24000,
+  "total_spend_usd": 167441478,
+  "raw_supplier_names": 3297,
+  "names_after_sql_cleaning": 1004,
+  "supplier_master_records": 98,
+  "uncategorized_lines": 13112,
+  "uncategorized_spend_usd": 92910518,
+  "true_suppliers": 98,
+  "master_purity_pct": 100.0,
+  "supplier_completeness_pct": 100.0,
+  "classification_accuracy_pct": 98.3,
+  "spend_by_category": [
+    {
+      "category": "Facilities",
+      "spend_usd": 44683536.0,
+      "suppliers": 16,
+      "non_po_pct": 18.4
+    },
+    {
+      "category": "Raw Materials",
+      "spend_usd": 39385437.0,
+      "suppliers": 19,
+      "non_po_pct": 19.0
+    },
+    {
+      "category": "IT Hardware",
+      "spend_usd": 25322376.0,
+      "suppliers": 18,
+      "non_po_pct": 17.7
+    },
+    {
+      "category": "Software",
+      "spend_usd": 14198081.0,
+      "suppliers": 15,
+      "non_po_pct": 18.7
+    },
+    {
+      "category": "Marketing",
+      "spend_usd": 13948602.0,
+      "suppliers": 13,
+      "non_po_pct": 16.4
+    },
+    {
+      "category": "Professional Services",
+      "spend_usd": 11528796.0,
+      "suppliers": 7,
+      "non_po_pct": 16.5
+    },
+    {
+      "category": "Logistics",
+      "spend_usd": 9204835.0,
+      "suppliers": 16,
+      "non_po_pct": 18.8
+    },
+    {
+      "category": "Travel",
+      "spend_usd": 5067914.0,
+      "suppliers": 12,
+      "non_po_pct": 19.2
+    },
+    {
+      "category": "Packaging",
+      "spend_usd": 2548424.0,
+      "suppliers": 16,
+      "non_po_pct": 18.4
+    },
+    {
+      "category": "MRO",
+      "spend_usd": 1553478.0,
+      "suppliers": 16,
+      "non_po_pct": 18.4
+    }
+  ],
+  "price_harmonization": [
+    {
+      "category": "Raw Materials",
+      "savings_usd": 2255313.0
+    },
+    {
+      "category": "Facilities",
+      "savings_usd": 2104847.0
+    },
+    {
+      "category": "IT Hardware",
+      "savings_usd": 1276446.0
+    },
+    {
+      "category": "Software",
+      "savings_usd": 842633.0
+    },
+    {
+      "category": "Marketing",
+      "savings_usd": 694565.0
+    },
+    {
+      "category": "Professional Services",
+      "savings_usd": 578554.0
+    },
+    {
+      "category": "Logistics",
+      "savings_usd": 525624.0
+    },
+    {
+      "category": "Travel",
+      "savings_usd": 351133.0
+    },
+    {
+      "category": "Packaging",
+      "savings_usd": 298354.0
+    },
+    {
+      "category": "MRO",
+      "savings_usd": 116766.0
+    }
+  ],
+  "supplier_consolidation": [
+    {
+      "category": "Raw Materials",
+      "tail_suppliers": 16,
+      "tail_spend_usd": 15776351.0,
+      "savings_usd": 1262108.0
+    },
+    {
+      "category": "Software",
+      "tail_suppliers": 12,
+      "tail_spend_usd": 7932844.0,
+      "savings_usd": 634628.0
+    },
+    {
+      "category": "IT Hardware",
+      "tail_suppliers": 15,
+      "tail_spend_usd": 5426484.0,
+      "savings_usd": 434119.0
+    },
+    {
+      "category": "Marketing",
+      "tail_suppliers": 10,
+      "tail_spend_usd": 5043485.0,
+      "savings_usd": 403479.0
+    },
+    {
+      "category": "Logistics",
+      "tail_suppliers": 13,
+      "tail_spend_usd": 5042850.0,
+      "savings_usd": 403428.0
+    },
+    {
+      "category": "Facilities",
+      "tail_suppliers": 13,
+      "tail_spend_usd": 4382490.0,
+      "savings_usd": 350599.0
+    },
+    {
+      "category": "Professional Services",
+      "tail_suppliers": 4,
+      "tail_spend_usd": 3721333.0,
+      "savings_usd": 297707.0
+    },
+    {
+      "category": "Travel",
+      "tail_suppliers": 9,
+      "tail_spend_usd": 2343043.0,
+      "savings_usd": 187443.0
+    },
+    {
+      "category": "Packaging",
+      "tail_suppliers": 13,
+      "tail_spend_usd": 1717263.0,
+      "savings_usd": 137381.0
+    },
+    {
+      "category": "MRO",
+      "tail_suppliers": 13,
+      "tail_spend_usd": 901665.0,
+      "savings_usd": 72133.0
+    }
+  ],
+  "totals": [
+    {
+      "total_spend_usd": 167441478.0,
+      "non_po_pct": 18.2,
+      "suppliers": 98
+    }
+  ]
+}
